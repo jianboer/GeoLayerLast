@@ -1,0 +1,20 @@
+GeoLayerLast third-party notices
+
+Depth Anything V2
+https://github.com/DepthAnything/Depth-Anything-V2
+The depth_anything_v2/ directory includes Depth Anything V2 code distributed
+under the Apache License, Version 2.0. See LICENSE-DepthAnythingV2.
+
+DINOv2
+https://github.com/facebookresearch/dinov2
+Copyright (c) Meta Platforms, Inc. and affiliates.
+The encoder in depth_anything_v2/dinov2.py and dinov2_layers/ includes
+DINOv2 code distributed under the Apache License, Version 2.0. See LICENSE.
+
+SAM 3
+https://github.com/facebookresearch/sam3
+SAM 3 is installed separately for mask generation. Its code and checkpoints
+are subject to the terms provided by Meta.
+
+External model weights, datasets and rendering assets are governed by their
+respective licenses.
