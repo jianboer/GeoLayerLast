@@ -181,3 +181,7 @@ We thank the authors of [Depth Anything V2](https://github.com/DepthAnything/Dep
 GeoLayerLast source code is licensed under the [Apache License 2.0](LICENSE).
 
 See [Third-party notices](THIRD_PARTY_NOTICES) for Depth Anything V2, DINOv2 and SAM 3. Model weights, datasets and rendering assets are subject to their respective licenses.
+
+## Star History
+
+[![GeoLayerLast Star History](https://api.star-history.com/svg?repos=jianboer/GeoLayerLast&type=Date)](https://www.star-history.com/#jianboer/GeoLayerLast&Date)

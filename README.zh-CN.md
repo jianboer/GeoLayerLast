@@ -181,3 +181,7 @@ python evaluate.py --manifest data/ready/test.jsonl \
 GeoLayerLast 源代码采用 [Apache 2.0 许可证](LICENSE)。
 
 Depth Anything V2、DINOv2 和 SAM 3 的许可信息见[第三方说明](THIRD_PARTY_NOTICES)。模型权重、数据集和渲染资产分别遵循各自的许可条款。
+
+## Star 增长趋势
+
+[![GeoLayerLast Star 增长趋势](https://api.star-history.com/svg?repos=jianboer/GeoLayerLast&type=Date)](https://www.star-history.com/#jianboer/GeoLayerLast&Date)
