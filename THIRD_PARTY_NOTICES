@@ -3,7 +3,7 @@ GeoLayerLast third-party notices
 Depth Anything V2
 https://github.com/DepthAnything/Depth-Anything-V2
 The depth_anything_v2/ directory includes Depth Anything V2 code distributed
-under the Apache License, Version 2.0. See LICENSE-DepthAnythingV2.
+under the Apache License, Version 2.0. See LICENSE.
 
 DINOv2
 https://github.com/facebookresearch/dinov2
