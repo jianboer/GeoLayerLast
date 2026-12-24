@@ -19,6 +19,10 @@ English · [简体中文](README.zh-CN.md)
 
 This repository contains the official implementation of **GeoLayerLast**. Given a single RGB image and a SAM 3 mask, GeoLayerLast recovers features of the surface seen through a transparent object and decodes them into a metric depth map.
 
+<p align="center">
+  <img src="assets/framework.svg" alt="GeoLayerLast architecture" width="100%">
+</p>
+
 ## News
 
 - **2026-12-23**: 🚀 Added [inference](infer.py), [joint training](train.py) and [evaluation](evaluate.py) scripts for **GeoLayerLast**.

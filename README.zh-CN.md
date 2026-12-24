@@ -19,6 +19,10 @@
 
 本仓库提供 **GeoLayerLast** 的官方实现。给定单张 RGB 图像和 SAM 3 预测的掩码，GeoLayerLast 先恢复透过透明物体所见表面的特征，再解码得到以米为单位的深度图。
 
+<p align="center">
+  <img src="assets/framework.svg" alt="GeoLayerLast 网络架构" width="100%">
+</p>
+
 ## 项目动态
 
 - **2026-12-23**：🚀 新增 **GeoLayerLast** [推理](infer.py)、[联合训练](train.py)和[评测](evaluate.py)脚本。
