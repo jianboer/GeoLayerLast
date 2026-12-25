@@ -188,4 +188,10 @@ See [Third-party notices](THIRD_PARTY_NOTICES) for Depth Anything V2, DINOv2 and
 
 ## Star History
 
-[![GeoLayerLast Star History](https://api.star-history.com/svg?repos=jianboer/GeoLayerLast&type=Date)](https://www.star-history.com/#jianboer/GeoLayerLast&Date)
+<a href="https://www.star-history.com/?type=date&repos=jianboer%2FGeoLayerLast">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=jianboer/GeoLayerLast&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=jianboer/GeoLayerLast&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=jianboer/GeoLayerLast&type=date&legend=top-left" />
+ </picture>
+</a>
