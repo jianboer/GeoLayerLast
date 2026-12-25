@@ -11,7 +11,7 @@
 <br>
 <sup>†</sup>同等贡献&emsp;&emsp;<sup>&#42;</sup>通讯作者
 
-<a href=""><img src="https://img.shields.io/badge/arXiv-GeoLayerLast-B31B1B?logo=arxiv&logoColor=white" alt="arXiv"></a> <a href=""><img src="https://img.shields.io/badge/GitHub-Code-181717?logo=github&logoColor=white" alt="GitHub"></a> <a href=""><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Models-0078D4" alt="Hugging Face Models"></a> <a href=""><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Dataset-FFB000" alt="Hugging Face Dataset"></a>
+<a href="https://arxiv.org/abs/2612.40445"><img src="https://img.shields.io/badge/arXiv-2612.40445-B31B1B?logo=arxiv&logoColor=white" alt="arXiv"></a> <a href="https://github.com/jianboer/GeoLayerLast"><img src="https://img.shields.io/badge/GitHub-Code-181717?logo=github&logoColor=white" alt="GitHub"></a> <img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face%20Models-Coming%20soon-0078D4" alt="Hugging Face Models (coming soon)"> <img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face%20Dataset-Coming%20soon-FFB000" alt="Hugging Face Dataset (coming soon)">
 
 [English](README.md) · 简体中文
 
@@ -25,12 +25,12 @@
 
 ## 项目动态
 
+- **2026-12-24**：📄 **GeoLayerLast** 论文已在 [arXiv](https://arxiv.org/abs/2612.40445) 上线。
 - **2026-12-23**：🚀 新增 **GeoLayerLast** [推理](infer.py)、[联合训练](train.py)和[评测](evaluate.py)脚本。
 - **2026-12-23**：🔥 新增 [SAM 3 掩码生成](generation/masks.py)和 [LayeredDepth-Syn 数据预处理](generation/syn.py)脚本。
 
 ## 待办清单
 
-- [ ] 添加 arXiv 论文链接。
 - [ ] 添加 42K 和 Syn 模型权重的 Hugging Face 下载链接。
 - [ ] 添加 GeoLayerLast-42K 的 Hugging Face 数据集链接及训练集、验证集和测试集清单。
 
@@ -186,6 +186,28 @@ GeoLayerLast 源代码采用 [Apache 2.0 许可证](LICENSE)。
 
 Depth Anything V2、DINOv2 和 SAM 3 的许可信息见[第三方说明](THIRD_PARTY_NOTICES)。模型权重、数据集和渲染资产分别遵循各自的许可条款。
 
+## 引用
+
+如果你在研究中使用了 GeoLayerLast，请引用我们的[论文](https://arxiv.org/abs/2612.40445)。
+
+```bibtex
+@misc{li2026geolayerlast,
+  title         = {{GeoLayerLast}: Geometry-Guided Monocular Layer-Last Depth Estimation},
+  author        = {Li, Jianbo and Si, Guoqing and Yang, Yishuai and Gan, Hongping and Shi, Yilei},
+  year          = {2026},
+  eprint        = {2612.40445},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2612.40445}
+}
+```
+
 ## Star 增长趋势
 
-[![GeoLayerLast Star 增长趋势](https://api.star-history.com/svg?repos=jianboer/GeoLayerLast&type=Date)](https://www.star-history.com/#jianboer/GeoLayerLast&Date)
+<a href="https://www.star-history.com/?type=date&repos=jianboer%2FGeoLayerLast">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=jianboer/GeoLayerLast&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=jianboer/GeoLayerLast&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=jianboer/GeoLayerLast&type=date&legend=top-left" />
+ </picture>
+</a>

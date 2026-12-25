@@ -11,7 +11,7 @@ School of Software, Northwestern Polytechnical University, Xi’an, China
 <br>
 <sup>†</sup>Equal contribution&emsp;&emsp;<sup>&#42;</sup>Corresponding author
 
-<a href=""><img src="https://img.shields.io/badge/arXiv-GeoLayerLast-B31B1B?logo=arxiv&logoColor=white" alt="arXiv"></a> <a href=""><img src="https://img.shields.io/badge/GitHub-Code-181717?logo=github&logoColor=white" alt="GitHub"></a> <a href=""><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Models-0078D4" alt="Hugging Face Models"></a> <a href=""><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Dataset-FFB000" alt="Hugging Face Dataset"></a>
+<a href="https://arxiv.org/abs/2612.40445"><img src="https://img.shields.io/badge/arXiv-2612.40445-B31B1B?logo=arxiv&logoColor=white" alt="arXiv"></a> <a href="https://github.com/jianboer/GeoLayerLast"><img src="https://img.shields.io/badge/GitHub-Code-181717?logo=github&logoColor=white" alt="GitHub"></a> <img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face%20Models-Coming%20soon-0078D4" alt="Hugging Face Models (coming soon)"> <img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face%20Dataset-Coming%20soon-FFB000" alt="Hugging Face Dataset (coming soon)">
 
 English · [简体中文](README.zh-CN.md)
 
@@ -25,12 +25,12 @@ This repository contains the official implementation of **GeoLayerLast**. Given 
 
 ## News
 
+- **2026-12-24**: 📄 Our **GeoLayerLast** paper is now available on [arXiv](https://arxiv.org/abs/2612.40445).
 - **2026-12-23**: 🚀 Added [inference](infer.py), [joint training](train.py) and [evaluation](evaluate.py) scripts for **GeoLayerLast**.
 - **2026-12-23**: 🔥 Added [SAM 3 mask generation](generation/masks.py) and [LayeredDepth-Syn preprocessing](generation/syn.py).
 
 ## TODO List
 
-- [ ] Add the arXiv paper link.
 - [ ] Add Hugging Face download links for the 42K and Syn checkpoints.
 - [ ] Add the Hugging Face dataset link and split manifests for GeoLayerLast-42K.
 
@@ -185,6 +185,22 @@ We thank the authors of [Depth Anything V2](https://github.com/DepthAnything/Dep
 GeoLayerLast source code is licensed under the [Apache License 2.0](LICENSE).
 
 See [Third-party notices](THIRD_PARTY_NOTICES) for Depth Anything V2, DINOv2 and SAM 3. Model weights, datasets and rendering assets are subject to their respective licenses.
+
+## Citation
+
+If you use GeoLayerLast in your research, please cite our [paper](https://arxiv.org/abs/2612.40445).
+
+```bibtex
+@misc{li2026geolayerlast,
+  title         = {{GeoLayerLast}: Geometry-Guided Monocular Layer-Last Depth Estimation},
+  author        = {Li, Jianbo and Si, Guoqing and Yang, Yishuai and Gan, Hongping and Shi, Yilei},
+  year          = {2026},
+  eprint        = {2612.40445},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2612.40445}
+}
+```
 
 ## Star History
 
